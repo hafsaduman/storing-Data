@@ -33,7 +33,7 @@ class MainActivity : AppCompatActivity() {
         sharedPref = this.getSharedPreferences("com.example.storingdata", MODE_PRIVATE)
         AgeFromPref= sharedPref.getInt("Age",-1) // kaydedilmiş veri yoksa -1 döndür
         if (AgeFromPref != -1){
-            binding.editText.setText ("Your Age : $UserAgePref ")
+            binding.editText.setText ("Your Age : $AgeFromPref ")
         }else
             binding.editText.setText ("Your Age :")
     }
